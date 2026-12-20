@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hello there, I'm CleverSushi13
 
-<!--
-**CleverSushi13/CleverSushi13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · native Lithuanian, learning Hindi
 
-Here are some ideas to get you started:
+I'm a systems programmer. Enjoy the process. Writing from San Jose, USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Spoken languages
+
+- Speaks Thai, Czech & a bit of Spanish
+
+## A few things about me
+
+- 🔭 Currently building a bot for personal use
+- 💬 Ask me about debugging
+
+## Curious about
+
+- performance
+- open source
+- type systems
+
+## Currently
+
+- 🧪 Exploring self-hosting
+- 📚 Learning Go and Elixir
+- 🔨 Building an open-source library
+
+## Daily drivers
+
+- `JavaScript`
+- `Python & SQL`
+- `SQL`
+- `JavaScript & Node.js`
+- `Python`
+- `Python & Flask`
+
+## Fun fact
+
+- ⚡ I own more keyboards than desks.
+
+---
+
+_First, solve the problem. Then, write the code. — John Johnson_
